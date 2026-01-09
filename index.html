@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>06/08 - começo 09/11</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Allura&family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            background: linear-gradient(135deg, #fdfbfb 0%, #ebedee 100%);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            font-family: 'Cormorant Garamond', serif;
+            overflow-x: hidden;
+        }
+
+        /* Tela de Entrada */
+        #welcome-screen {
+            text-align: center;
+            position: fixed;
+            z-index: 10;
+            transition: all 2s ease;
+        }
+
+        .heart {
+            color: #d4af37;
+            font-size: 2rem;
+            margin-bottom: 10px;
+            animation: pulse 2s infinite;
+        }
+
+        @keyframes pulse {
+            0% { transform: scale(1); opacity: 0.8; }
+            50% { transform: scale(1.2); opacity: 1; }
+            100% { transform: scale(1); opacity: 0.8; }
+        }
+
+        h1.title {
+            font-family: 'Allura', cursive;
+            font-size: 3.5rem;
+            color: #333;
+            margin: 0;
+        }
+
+        .subtitle {
+            font-style: italic;
+            color: #888;
+            margin-bottom: 30px;
+        }
+
+        button.open-btn {
+            background: #fff;
+            border: 1px solid #d4af37;
+            padding: 12px 40px;
+            font-family: 'Cormorant Garamond', serif;
+            font-size: 1rem;
+            cursor: pointer;
+            letter-spacing: 3px;
+            transition: all 0.5s ease;
+            color: #d4af37;
+            border-radius: 50px;
+        }
+
+        button.open-btn:hover {
+            background: #d4af37;
+            color: #fff;
+            box-shadow: 0 5px 15px rgba(212, 175, 55, 0.3);
+        }
+
+        /* Container da Carta */
+        #letter-container {
+            display: none;
+            width: 85%;
+            max-width: 550px;
+            background: #fff;
+            padding: 50px;
+            box-shadow: 0 20px 50px rgba(0,0,0,0.05);
+            border: 1px solid #f0e6d2;
+            opacity: 0;
+            transform: translateY(30px);
+            transition: all 2.5s ease;
+            position: relative;
+            z-index: 5;
+        }
+
+        /* Borda Dourada Interna */
+        .inner-border {
+            position: absolute;
+            top: 15px; left: 15px; right: 15px; bottom: 15px;
+            border: 1px solid #f0e6d2;
+            pointer-events: none;
+        }
+
+        .handwriting {
+            font-family: 'Allura', cursive;
+            font-size: 2.8rem;
+            color: #2c3e50;
+            margin-bottom: 25px;
+            display: block;
+        }
+
+        .letter-text {
+            font-size: 1.25rem;
+            line-height: 1.9;
+            color: #444;
+            text-align: justify;
+        }
+
+        .highlight {
+            color: #b89214;
+            font-weight: 600;
+        }
+
+        .signature {
+            margin-top: 50px;
+            text-align: right;
+            font-family: 'Allura', cursive;
+            font-size: 2.2rem;
+            color: #2c3e50;
+        }
+
+        .fade-in {
+            opacity: 1 !important;
+            transform: translateY(0) !important;
+        }
+    </style>
+</head>
+<body>
+
+    <audio id="bgMusic" loop>
+        <source src="musica.mp3" type="audio/mpeg">
+    </audio>
+
+    <div id="welcome-screen">
+        <div class="heart">❤</div>
+        <h1 class="title">06/08 - começo 09/11</h1>
+        <p class="subtitle">Em um mundo de ruídos, deixo aqui o meu silêncio mais sincero.</p>
+        <button class="open-btn" onclick="openLetter()">ABRIR COM AMOR</button>
+    </div>
+
+    <div id="letter-container">
+        <div class="inner-border"></div>
+        <span class="handwriting">Minha querida,</span>
+        
+        <div class="letter-text">
+            <p>Não escrevo por impulso. Escrevo com a reverência de quem pisa em solo sagrado. Meu coração está quieto, <span class="highlight">ajoelhado diante de Deus</span>, grato pelo privilégio de ter você na minha vida.</p>
+            
+            <p>Olhando para nós, eu sei que o que vivemos não foi superficial. Eu sei a profundidade de onde seu coração tocou o meu. A entrega que existiu entre nós não foi acaso; foi a marca de um sentimento verdadeiro. Eu honro isso. Eu guardo isso. E é justamente por saber que o que você sentiu foi real, que venho afirmar: o que sinto também é.</p>
+            
+            <p>Não é emoção passageira, é decisão. É o compromisso de um homem que não quer apenas passar pela sua vida, mas caminhar ao seu lado, protegendo seu coração em qualquer futuro. Você mora em mim como uma resposta de oração que chegou para ficar.</p>
+            
+            <p>E há algo maior aqui. Quando busco a Deus, Ele não me traz dúvida, Ele me traz você. Ele me traz a paz de quem encontrou algo raro.</p>
+            
+            <p>Por isso, faço um único pedido: não acredite apenas nas minhas palavras. <b>Leve o que escrevo para o silêncio da sua oração.</b> Pergunte a Ele. Tenho a certeza serena de que, se você buscar ao Senhor sobre nós, Ele vai confirmar que o meu amor não é um jogo. Ele vai te mostrar que aqui você tem um lugar seguro e uma aliança que deseja te honrar todos os dias.</p>
+            
+            <p>Que fiquem apenas a paz e a verdade do que somos.</p>
+        </div>
+
+        <div class="signature">
+            Com carinho e fé,<br>
+            Sempre seu.
+            Chaveirinho ❤️
+        </div>
+    </div>
+
+    <script>
+        function openLetter() {
+            const music = document.getElementById('bgMusic');
+            const screen = document.getElementById('welcome-screen');
+            const letter = document.getElementById('letter-container');
+            
+            // Inicia a música
+            music.play();
+            
+            // Esconde tela inicial
+            screen.style.opacity = '0';
+            screen.style.transform = 'scale(0.9)';
+            
+            setTimeout(() => {
+                screen.style.display = 'none';
+                letter.style.display = 'block';
+                setTimeout(() => {
+                    letter.classList.add('fade-in');
+                }, 100);
+            }, 2000);
+        }
+    </script>
+</body>
+</html>
